@@ -1,0 +1,32 @@
+#2.2 Thinking and Decisions
+A doctor sees three flu cases and quickly calls the fourth patient's illness flu too, without tests. Her fast diagnosis relies on|the availability heuristic|an algorithm|functional fixedness|divergent thinking|Recent cases come to mind easily. An algorithm would check every possible cause.
+"Save 200 lives" and "400 will die" describe the same plan for 600 people, but people choose differently. This is|framing|priming|a sunk cost|assimilation|Same facts, different wording.
+A child calls every round fruit "apple," then learns the word "orange" and makes a new category. The last step is|accommodation|assimilation|priming|convergent thinking|Making a new category changes the schema.
+#2.3 Introduction to Memory
+Damage to the phonological loop would hurt which task the most?|Repeating a sentence you just heard|Rotating a shape in your mind|Remembering a face|Drawing a map|The loop holds sounds and words. The others are visual.
+Which pair is matched correctly?|Semantic: knowing what a guitar is|Episodic: knowing how to play guitar|Procedural: your first guitar lesson|Prospective: a guitar song you knew|Playing is procedural, the first lesson is episodic, a future plan is prospective.
+A person reads a list and only counts the vowels. Later recall is poor because processing was|structural|semantic|elaborative|episodic|Counting letters is shallow, so the memory is weak.
+#2.4 Encoding
+You meet ten people at a party and remember the first two best the NEXT day. This is|the primacy effect|the recency effect|chunking|the testing effect|First items reached long-term memory. Recency fades after a delay.
+Which plan uses both spacing and testing?|A short self-quiz every other day|Rereading all night before the test|Highlighting the book once|Copying the notes on Sunday|Spread out plus retrieval practice gives the strongest memory.
+Remembering "ROY G. BIV" for rainbow colors is|an acronym mnemonic|the method of loci|massed practice|iconic memory|Each letter stands for a color.
+#2.5 Storage
+Brain scans show that a new explicit memory depends first on the|hippocampus|cerebellum|medulla|occipital lobe|The hippocampus helps form explicit memories. The cerebellum supports procedural ones.
+Which store does "What did you just say? Oh, never mind, I got it" show?|Echoic|Iconic|Procedural|Flashbulb|The sound stayed for a few seconds, long enough to process it.
+In Ebbinghaus's results, recall was 58% after 20 minutes and 21% after 31 days. The graph would|fall fast, then flatten|fall in a straight line|rise, then fall|stay flat, then drop|Most loss comes early.
+#2.6 Retrieval
+A student studies with music and recalls more when the same music plays in the test. This is|context-dependent memory|mood-congruent memory|the recency effect|source amnesia|The music is part of the outside environment.
+Which question is a recall item?|Who made the first intelligence test?|Which of these four made the first test?|True or false: Binet made the first test|Match each name to a test|You must produce the answer with no options.
+A student feels sure he will get 100 without checking himself, and gets 60. This is|overconfidence|hindsight bias|priming|incubation|He was too sure BEFORE the result.
+#2.7 Forgetting
+You call your new teacher by your old teacher's name. This is|proactive interference|retroactive interference|encoding failure|repression|The old name blocks the new one.
+Learning Spanish this year makes you forget the French you knew. This is|retroactive interference|proactive interference|anterograde amnesia|priming|New learning blocks old information.
+A witness is asked "Did you see THE broken headlight?" and later reports one that did not exist. This is the|misinformation effect|testing effect|serial position effect|self-reference effect|The question suggested false information.
+A patient remembers his childhood but not a doctor he met an hour ago. He has|anterograde amnesia|retrograde amnesia|infantile amnesia|source amnesia|Old memories are fine, new ones cannot form.
+#2.8 Intelligence
+A school's math test covers only addition, although students learned four operations. It lacks|content validity|test-retest reliability|standardization|split-half reliability|It does not cover the whole topic.
+Mental age 9, chronological age 12. With the original formula, the IQ is|75|133|97|90|9 / 12 x 100 = 75.
+A score of 85 on a test with mean 100 and SD 15 is higher than about what percent of people?|16%|34%|50%|2%|50% minus 34% leaves 16% below 85.
+Inventing a new recipe from strange ingredients shows which part of Sternberg's theory?|Creative|Analytical|Practical|Crystallized|New ideas in a new situation are creative intelligence.
+A new IQ test agrees strongly with the trusted Wechsler test. This supports its|criterion validity|split-half reliability|test-retest reliability|standardization|It matches another trusted measure.
+Half a class learns that the brain grows with effort, and their grades improve. They learned|a growth mindset|a fixed mindset|stereotype threat|a mental set|They believe ability can change.

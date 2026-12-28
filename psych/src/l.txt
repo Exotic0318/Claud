@@ -1,0 +1,178 @@
+#2.2 Thinking and Decisions
+=How we organize ideas
+Concept ~ kavram ~ A mental group of similar things. "Birds" is a concept.
+Prototype ~ en tipik örnek ~ The best example of a concept. For many people, a sparrow is a better "bird" than a penguin.
+Schema ~ şema ~ A mental framework that organizes what you know, like your idea of a birthday party.
+Assimilation ~ özümleme ~ You put something new into an OLD schema. A child sees a cat and says "dog."
+Accommodation ~ uyumsama ~ You CHANGE the schema. The child learns that cats and dogs are different.
+=Solving problems
+Algorithm ~ algoritma ~ A step by step procedure. Often slow, but it guarantees the answer.
+Heuristic ~ kısa yol ~ A mental shortcut. Fast, but it can be wrong.
+Representativeness heuristic ~ temsil edicilik ~ You judge by how well something matches a prototype or stereotype. "Quiet with glasses, so a librarian."
+Availability heuristic ~ kolay akla gelme ~ You judge by what comes to mind first. Plane crash news makes flying feel dangerous.
+Insight ~ içgörü ~ The answer comes suddenly, the "aha" moment.
+=What hurts decisions
+Mental set ~ zihinsel kurulum ~ You repeat a METHOD that worked before and miss an easier one.
+Functional fixedness ~ işleve takılma ~ You see only the usual use of an OBJECT.
+Framing ~ çerçeveleme ~ The same fact, said differently, changes the decision. "90% fat free" or "10% fat."
+Priming ~ ön hazırlama ~ Something you saw before affects your next thought, often without awareness.
+Gambler's fallacy ~ kumarbaz yanılgısı ~ Believing past chance events change the next one. Coins have no memory.
+Sunk cost fallacy ~ batık maliyet ~ Continuing only because you already spent money, time or effort.
+=Creativity
+Divergent thinking ~ ıraksak düşünme ~ Many possible answers. "List uses for a spoon."
+Convergent thinking ~ yakınsak düşünme ~ Narrowing down to ONE best answer.
+Executive functions ~ yürütücü işlevler ~ Planning, organizing and self-control. Frontal lobe. Remember Phineas Gage.
+!Mental set is about a method. Functional fixedness is about an object.
+!Availability: easy to remember. Representativeness: matches a stereotype.
+#2.3 Introduction to Memory
+=The three steps
+Encoding ~ kodlama ~ Getting information in.
+Storage ~ depolama ~ Keeping it.
+Retrieval ~ geri çağırma ~ Getting it back out.
+@flow
+=Types of long-term memory
+Explicit (declarative) ~ açık bellek ~ With conscious awareness: episodic, semantic, prospective.
+Episodic ~ anısal ~ Your personal events. Your last birthday.
+Semantic ~ anlamsal ~ Facts and concepts. Paris is in France.
+Prospective ~ ileriye dönük ~ Remembering to do something later. "Buy milk after school."
+Implicit (nondeclarative) ~ örtük bellek ~ Without conscious awareness: skills, conditioned responses, priming.
+Procedural ~ işlemsel ~ Knowing HOW. Riding a bike, brushing your teeth.
+=The models
+Multistore model ~ çoklu depo ~ Atkinson and Shiffrin. Sensory, then short-term, then long-term.
+Working memory ~ çalışma belleği ~ Baddeley and Hitch. An active workspace, not only a box.
+Central executive ~ merkezi yönetici ~ The boss. It directs attention. Prefrontal cortex.
+Phonological loop ~ sesli döngü ~ Words and sounds.
+Visuospatial sketchpad ~ görsel alan ~ Images and space.
+Effortful and automatic processing ~ çabalı, otomatik ~ New skills need effort. With practice they become automatic.
+=Levels of processing
+@levels
+=Biology
+Long-term potentiation (LTP) ~ uzun süreli güçlenme ~ Repeated firing makes a connection stronger. "Neurons that fire together, wire together."
+!Explicit: you can say it. Implicit: you can do it.
+!Attention moves information from sensory to short-term memory. Encoding moves it to long-term memory.
+#2.4 Encoding
+=Encoding strategies
+Mnemonic devices ~ hafıza teknikleri ~ Acronyms, songs and rhymes that connect new information to something familiar.
+Method of loci ~ yer yöntemi ~ You place items along a familiar route in your mind.
+Chunking ~ gruplama ~ Grouping into meaningful units. 0533 876 54 12.
+Self-reference effect ~ kendine bağlama ~ You remember things better when they connect to your own life.
+=Timing
+Distributed practice ~ aralıklı çalışma ~ Study spread over days. Best for long-term memory. This is the spacing effect.
+Massed practice ~ yığılmış çalışma ~ Cramming. Fast learning, fast forgetting.
+=Order
+Serial position effect ~ sıra etkisi ~ We recall the first and last items best.
+@serial
+Primacy effect ~ öncelik ~ FIRST items. They got more rehearsal and reached long-term memory.
+Recency effect ~ sonluk ~ LAST items. They are still in short-term memory, so a delay removes this effect.
+=Research skill from your slides
+Dr. Hermann's study ~ mnemonik çalışması ~ Students CHOSE their strategy. There was no random assignment, so he cannot say that a strategy caused better scores.
+!A delay with a distracting task kills recency but not primacy.
+#2.5 Storage
+=The three stores
+@stores
+=Studies to know
+Sperling, partial report ~ duyusal bellek ~ A tone after the letters let people recall any row. Iconic memory holds a lot but fades in under a second.
+Digit span, Miller ~ kısa süreli kapasite ~ Short-term memory holds about 7 plus or minus 2 items.
+Ebbinghaus ~ unutma eğrisi ~ Used nonsense syllables to remove meaning. Forgetting is fastest right after learning, then it levels off.
+@curve
+Lashley ~ dağınık depolama ~ Rats kept part of the memory after brain cuts. Memories are distributed across the cortex.
+Henry Molaison (H.M.) ~ hipokampus ~ Lost much of his hippocampus and could not form new explicit memories.
+=Keeping information
+Maintenance rehearsal ~ tekrar ~ Repeating it. Keeps it in short-term memory for a while.
+Elaborative rehearsal ~ anlam katma ~ Adding meaning. Moves it to long-term memory.
+Consolidation ~ pekiştirme ~ A new memory becomes stable over time. Sleep helps.
+Autobiographical memory ~ otobiyografik ~ Memories of your own life are easier to remember.
+Flashbulb memory ~ flaş bellek ~ A vivid memory of an emotional event such as 9/11. Vivid does not mean accurate.
+!Iconic is an image and lasts under a second. Echoic is an echo and lasts 3 to 4 seconds.
+#2.6 Retrieval
+=Two ways to retrieve
+Recall ~ hatırlama ~ No options are given. Essay or fill in the blank. Harder.
+Recognition ~ tanıma ~ The answer is in front of you. Multiple choice, police lineup.
+=Retrieval cues
+Retrieval cue ~ hatırlatıcı ipucu ~ Anything that helps bring a memory back: a hint, a photo, a smell, the first words of a song.
+Cued recall ~ ipuçlu hatırlama ~ You get a hint, such as the first letter, and produce the rest yourself.
+Context-dependent ~ bağlama bağlı ~ Same SURROUNDINGS as when you learned: the room, the sounds, the smells, the people. You go back to the kitchen and remember.
+State-dependent ~ duruma bağlı ~ Same internal CONDITION. Tired, sick or after coffee.
+Mood-congruent ~ ruh haline uygun ~ Your mood brings back memories with the SAME emotion.
+=Strategies
+Testing effect ~ test etkisi ~ Testing yourself beats rereading. You are doing it right now.
+Metacognition ~ düşünme üzerine düşünme ~ Knowing what you know and what you don't.
+Incubation ~ kuluçka ~ Taking a break from a problem so the answer can appear.
+=Biases with memory
+Confirmation bias ~ doğrulama ~ Looking only for evidence that agrees with you.
+Hindsight bias ~ sonradan bilme ~ "I knew it all along," after the result.
+Overconfidence ~ aşırı güven ~ Being more sure than you should be.
+!Context is the environment around you, not only the room. State is your body and mind. A hint, such as the first words of a song, is a retrieval cue.
+#2.7 Forgetting
+=Why we forget
+Encoding failure ~ kodlama hatası ~ It never got in. You never noticed the detail on the coin.
+Storage decay ~ depoda silinme ~ It faded because you did not use it.
+Retrieval failure ~ geri çağıramama ~ It is stored but you cannot reach it. Tip of the tongue.
+Repression ~ bastırma ~ Freud: painful memories are pushed away. Psychodynamic view.
+=Interference
+@interf
+=Amnesia
+@amnesia
+Source amnesia ~ kaynak ~ You know the information but not where you learned it.
+Infantile amnesia ~ bebeklik ~ We remember almost nothing from our first years.
+Psychogenic amnesia ~ psikolojik ~ Memory loss with no physical cause.
+Alzheimer's ~ Alzheimer ~ A gradual loss of neurons. Not the same as amnesia.
+=Memory can change
+Reconsolidation ~ yeniden pekiştirme ~ Each time you recall a memory, it can change a little.
+Confabulation ~ boşluk doldurma ~ The brain fills gaps with false details. It is not lying.
+Misinformation effect ~ yanlış bilgi etkisi ~ Loftus, 1974. "Smashed" gave higher speed estimates than "hit."
+Imagination inflation ~ hayal etkisi ~ Imagining an event makes you more sure it happened.
+!Ask: which one is BLOCKED? New blocked is proactive. Old blocked is retroactive.
+#2.8 Intelligence
+=One or many?
+Spearman ~ g faktörü ~ One general intelligence. Good in one area, usually good in others.
+Gardner ~ çoklu zeka ~ Many separate intelligences, such as musical and spatial.
+Sternberg ~ üçlü kuram ~ Three: analytical, creative, practical.
+Fluid intelligence ~ akıcı zeka ~ Solving NEW problems. Drops with age.
+Crystallized intelligence ~ birikmiş zeka ~ Knowledge you collected. Stays or grows with age.
+Heredity and environment ~ kalıtım ve çevre ~ Both matter. Twin studies point to heredity. Better schools and homes raising scores point to environment.
+=History of testing
+Binet ~ ilk test ~ Made the first test to find French children who needed help.
+Terman ~ Stanford-Binet ~ Adapted it for the US. He supported eugenics, and the test was misused.
+Wechsler ~ WAIS ~ Made the most used adult intelligence test.
+@iq
+@bell
+=A good test needs
+Standardization ~ standartlaştırma ~ Same procedure for everyone, so scores can be compared.
+Reliability ~ güvenilirlik ~ CONSISTENT results. Test-retest (same test twice) or split-half (two halves agree).
+Validity ~ geçerlilik ~ Measures what it SHOULD measure.
+Content validity ~ kapsam ~ Covers the whole topic.
+Construct validity ~ yapı ~ Really measures the concept, such as creativity.
+Criterion validity ~ ölçüt ~ Matches a real-world result or another trusted measure.
+Predictive validity ~ yordama ~ Predicts future performance.
+Achievement test ~ başarı testi ~ What you ALREADY learned.
+Aptitude test ~ yetenek testi ~ Your FUTURE potential.
+=Bias and society
+Flynn effect ~ Flynn etkisi ~ Average IQ scores rise over generations.
+Stereotype threat ~ kalıp yargı tehdidi ~ Fear of a negative stereotype LOWERS your score.
+Stereotype lift ~ kalıp yargı desteği ~ A stereotype RAISES your score.
+Within and between groups ~ grup içi, arası ~ Scores vary more inside a group than between groups.
+Growth and fixed mindset ~ gelişim, sabit ~ Growth: ability can improve. Fixed: ability cannot change.
+!A test can be reliable but not valid. A scale that is always 5 kg wrong is one example.
+#Research skills (Unit 0)
+=Variables
+Independent variable (IV) ~ bağımsız değişken ~ What the researcher CHANGES. "Rain sounds or silence."
+Dependent variable (DV) ~ bağımlı değişken ~ What the researcher MEASURES. "Words remembered."
+Operational definition ~ işlemsel tanım ~ Exactly how you measure it, in numbers or clear steps.
+Confounding variable ~ karıştırıcı değişken ~ Something else that could explain the result.
+=Random, two different things
+Random sampling ~ rastgele örneklem ~ WHO gets into the study. Lets you generalize.
+Random assignment ~ rastgele atama ~ Which GROUP they go to. Lets you say "cause."
+Double-blind ~ çift kör ~ Participants and assistants do not know the groups. Stops expectations.
+=Ethics
+Informed consent ~ bilgilendirilmiş onam ~ BEFORE the study, people agree to join.
+Debriefing ~ sonradan bilgilendirme ~ AFTER the study, you explain the real purpose.
+Protection from harm ~ zarardan koruma ~ Psychological harm counts too, such as feeling stupid.
+=Reading numbers
+Percentile ~ yüzdelik dilim ~ The percent of people BELOW you. Not the percent correct.
+@bell
+Standard deviation ~ standart sapma ~ How spread out the scores are. A wider curve has a larger SD.
+Mean, median, mode ~ ortalama, ortanca, mod ~ Outliers pull the mean the most.
+Correlation ~ korelasyon ~ Two things move together. Positive: same direction. Negative: opposite. It never proves cause.
+Likert scale ~ Likert ölçeği ~ Rating agreement with numbers, such as 1 to 5.
+!Normal curve parts to memorize: 34, 13.5 and about 2 percent on each side of the mean.
