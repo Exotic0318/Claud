@@ -444,7 +444,8 @@ function boxOf(list){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;
  list.forEach(c=>{if(c.id==='690'){x1=Math.max(x1,c.m[0]+20);return}if(c.b[2]-c.b[0]>D.W*.45){x0=Math.min(x0,c.l[0]-80);x1=Math.max(x1,c.l[0]+80);y0=Math.min(y0,c.l[1]-80);y1=Math.max(y1,c.l[1]+80);return}x0=Math.min(x0,c.b[0]);y0=Math.min(y0,c.b[1]);x1=Math.max(x1,c.b[2]);y1=Math.max(y1,c.b[3])});
  const p=40;return[x0-p,y0-p,x1-x0+2*p,y1-y0+2*p]}
 function aspect(b){const r=S.clientWidth/S.clientHeight||1;let [x,y,w,h]=b;if(w/h<r){const nw=h*r;x-=(nw-w)/2;w=nw}else{const nh=w/r;y-=(nh-h)/2;h=nh}return[x,y,w,h]}
-function fit(){let b;FULL=null;if(!D.c.length)b=[0,0,D.W,D.H];else{FULL=aspect(boxOf(D.c));b=boxOf(isT()||isAll()?D.c:D.c.filter(inScope))}
+function tall(){const w=S.clientWidth;S.style.height='';if(!D.c.length||innerWidth>600||D.regs||document.body.classList.contains('fs')||!w)return;const b=boxOf(D.c);S.style.height=Math.round(Math.min(innerHeight*.64-60,Math.max(320,w*b[3]/b[2]+24)))+'px'}
+function fit(){tall();let b;FULL=null;if(!D.c.length)b=[0,0,D.W,D.H];else{FULL=aspect(boxOf(D.c));b=boxOf(isT()||isAll()?D.c:D.c.filter(inScope))}
  const r=S.clientWidth/S.clientHeight||1;let [x,y,w,h]=b;if(w/h<r){const nw=h*r;x-=(nw-w)/2;w=nw}else{const nh=w/r;y-=(nh-h)/2;h=nh}
  home=[x,y,w,h];setVB(home)}
 function labels(){gL.innerHTML='';if(mode!=='learn')return;const z=vb[2]<home[2]*0.6;lastZ=z;const cw=S.clientWidth||1000,sc=cw/vb[2],fp=FP(),placed=[];
@@ -945,5 +946,17 @@ button.on{background:var(--paper);color:#0e1a30;border-color:var(--paper)}
 #conts .ccomb{border-radius:8px}
 .acol{border-radius:10px;background:transparent}.acol h5{font-weight:800}
 .stats .sec,.kpi span,.stats th,.mp .h{font-weight:700;font-size:13px;letter-spacing:0}
+</style>
+<style id="fit">
+/* touch sizes and small text */
+.logo,.pill.hl{min-height:44px}.pill{min-height:32px}
+#conts button,#regs button,.lng button,.clues button,#game .hbtn,#game .rt,.zm button,.stats button,.stats select{min-height:44px!important}
+#regs button.on,#regs button{min-width:44px}.zm button{width:44px!important}
+.area .x{display:inline-grid;place-items:center;min-width:32px;min-height:32px;margin:0 -8px 0 2px}
+.choice kbd{font-size:14px}.mh,#mbtn small,.tasks span,.tsw small,.card .n,.card .tt,.card .pr div,.card .pr em,.acol h5 span,#regs .sc,.stats .sy,.stats .lg,.kpi small,.hb .v,.mb em,.stats td.hd2,.stats .tg,.card.last:after{font-size:13px!important}
+.fig text{font-size:13px}.tg{letter-spacing:0}
+#zr{font-size:20px!important}
+/* phone: the zoom buttons sit under the map, so they never cover a country */
+@media(max-width:600px){body:not(.fs) .zm{position:static;flex-direction:row;justify-content:flex-end;gap:8px;padding:8px;border-top:1px solid var(--line)}}
 </style>
 <script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></body></html>
